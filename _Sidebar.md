@@ -5,8 +5,7 @@
 * Windows desktop apps
 * Windows 7
 * Windows Vista
-* Windows phone 8.1
-Xbox One
+* Xbox One
 
 # For Development
 * Visual Studio 2015
