@@ -2,5 +2,10 @@ UVAtlas, a shared source library for creating and packing an isochart texture at
 
 See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-return-of-the-isochart.aspx) and [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb206321.aspx) for an overview.
 
+[[UVAtlas]] library
+
 # CodePlex
 UVAtlas is hosted on [CodePlex](http://go.microsoft.com/fwlink/?LinkID=512686). See that website for documentation, issues tracking, and discussions.
+
+# Porting from D3DX
+See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
