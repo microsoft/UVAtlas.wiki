@@ -11,7 +11,7 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-r
 [[Resources]]
 
 # CodePlex
-UVAtlas is hosted on [CodePlex](http://go.microsoft.com/fwlink/?LinkID=512686). See that website for documentation, issues tracking, and discussions.
+UVAtlas is hosted on [CodePlex](https://uvatlas.codeplex.com/). See that website for documentation, issues tracking, and discussions.
 
 # Porting from D3DX
 See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
