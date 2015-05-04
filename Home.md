@@ -1,3 +1,5 @@
+http://go.microsoft.com/fwlink/?LinkID=512686
+
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas.
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
