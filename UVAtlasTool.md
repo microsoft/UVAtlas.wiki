@@ -13,11 +13,13 @@ _The original tool imported from legacy X files. This version imports from Wavef
 The optional command-line switches are described in the following table.
 
 # Optional Switches Description 
-* **-q <level>**: sets quality level to DEFAULT, FAST or QUALITY. With DEFAULT, the tool uses QUALITY for meshes below a threshold, and FAST otherwise.
-* **-n <number>**: sets the maximum number of charts to generate. The default of 0 uses max-stretch as the limit. Note this is a soft limit.
-* **-st <float>**: sets the maximum amount of stretch 0.0..1.0, defaulting to 0.16667
+* **-q _level_**: sets quality level to DEFAULT, FAST or QUALITY. With DEFAULT, the tool uses QUALITY for meshes below a threshold, and FAST otherwise.
 
-* **-g <float>**: is the the gutter width between charts in texels, which defaults to 2.0
+* **-n _number_**: sets the maximum number of charts to generate. The default of 0 uses max-stretch as the limit. Note this is a soft limit.
+
+* **-st _float_**: sets the maximum amount of stretch 0.0..1.0, defaulting to 0.16667
+
+* **-g _float_**: is the the gutter width between charts in texels, which defaults to 2.0
 
 * **-w**, **-h**: number texture width/height for the atlas, defaults to 512x512.
 
@@ -35,11 +37,11 @@ The optional command-line switches are described in the following table.
 
 * **-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
 
-* **-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has "_texture" appended.
+* **-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
 
-* **-it <filename>**: calculates IMT for the mesh using this texture map
+* **-it _filename_**: calculates IMT for the mesh using this texture map
 
-* **-iv <channel>**: calculates IMT using per-vertex data where channel is NORMAL, COLOR, or TEXCOORD
+* **-iv _channel_**: calculates IMT using per-vertex data where channel is NORMAL, COLOR, or TEXCOORD
 
 * **-sdkmesh**: output an ``SDKMESH`` file (the default) 
 * **-cmo**: output a ``CMO`` file (requires normals, tangents and texture coordinates). 
@@ -49,7 +51,7 @@ The optional command-line switches are described in the following table.
 
 * **-flip**: reverses the winding of faces 
 * **-fliptc**: reverses the winding of the faces and flips the texture coordinate (assumes no wrapping)
-* **-o <filename>**: specifies output filename which is otherwise generated from the input file name. Use of this switch supports only one input file.
+* **-o _filename_**: specifies output filename which is otherwise generated from the input file name. Use of this switch supports only one input file.
 
 * **-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
 
