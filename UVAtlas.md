@@ -6,8 +6,39 @@ The majority of the header files here are intended for internal implementation o
 # Namespace
 All the functions in the library are in the **DirectX** C++ namespace.
 
+# Functions
+* **UVAtlasCreate** - Create a UV atlas for a mesh. This function performs the same operation as  ``UVAtlasPartition`` then ``UVAtlasPack``.
+
+* **UVAtlasPartition** - Create a UV atlas for a mesh, which is then followed by a call to ``UVAtlasPack``.
+* **UVAtlasPack** - Pack mesh partitioning data into an atlas from the partition created by ``UVAtlasPartition``.
+
+* **UVAtlasComputeIMTFromPerVertexSignal** - Calculate per-triangle IMT's from from per-vertex data, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``. This function allows you to calculate the IMT based off of any value in a mesh (color, normal, etc).
+
+* **UVAtlasComputeIMTFromSignal** - Calculates per-triangle IMT's from a custom application-specified signal that varies over the surface of the mesh (generally at a higher frequency than vertex data), to be used as input to  ``UVAtlasCreate`` or ``UVAtlasPartition``. The signal is evaluated via a user-specified callback function.
+
+* **UVAtlasComputeIMTFromTexture** - Calculates per-triangle IMT's from a texture mapped onto a mesh, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``.
+
+* **UVAtlasComputeIMTFromPerTexelSignal** - Calculate per-triangle IMT's from per-texel data. This function is similar to ``UVAtlasComputeIMTFromTexture``, but can calculate higher dimensional values than 4.
+
+* **UVAtlasApplyRemap** - This function applies a vertex remap from ``UVAtlasCreate`` or ``UVAtlasPartition`` to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
+
+# Structures
+``UVAtlasVertex`` is the result output from the atlas creation, partition, and pack operations. It contains a position (which is taken from the original input data possibly with vertex duplication) with unique uv data which is the result of the isochart atlasing.
+
+# Parameters
+The following standard parameters are used throughout the library:
+* **indices**: A 16-bit or 32-bit indexed description of the triangles in a mesh. This must have 3 * nFaces entries, and every group of 3 describes the vertices for a triangle face.
+* **indexFormat**: If using 16-bit indices, use ``DXGI_FORMAT_R16_UINT``. If using 32-bit indices, use ``DXGI_FORMAT_R32_UINT``. No other value is supported.
+* **nFaces**: Number of faces in the mesh.
+* **positions**: The vertex positions of the mesh as indexed by entries in indices. This must have nVerts entries.
+* **texcoords**: The UV texture coordinates of the mesh as indexed by entries in indices. This must have nVerts entries.
+* **nVerts: Number of vertices in the mesh.
+* **adjacency**: A 32-bit index array with nFaces * 3 entries containing the  edge adjacencies for each face in a mesh. Can be -1u to indicate an unused entry. Note: this can be computed from mesh data using [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981)
+* **statusCallback**: Since the atlas creation process can be very CPU intensive, this allows the programmer to specify a function to be called periodically to provide feedback status to the user. It should return S_OK to continue and E_ABORT to abort the current operation.
+* **callbackFrequency**: This lets you specify how often the callback will be invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY``.
+
 # Adding to a VS solution
-In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate .vcxproj file to your solution.
+In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate .vcxproj file to your solution. Note: This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as ``FinializeVB``
 
 * _UVAtlas_2015_ is for Windows desktop applications building with VS 2015 
 * _UVAtlas_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher 
