@@ -33,7 +33,7 @@ The following standard parameters are used throughout the library:
 * **positions**: The vertex positions of the mesh as indexed by entries in indices. This must have nVerts entries.
 * **texcoords**: The UV texture coordinates of the mesh as indexed by entries in indices. This must have nVerts entries.
 * **nVerts: Number of vertices in the mesh.
-* **adjacency**: A 32-bit index array with nFaces * 3 entries containing the  edge adjacencies for each face in a mesh. Can be -1u to indicate an unused entry. Note: this can be computed from mesh data using [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981)
+* **adjacency**: A 32-bit index array with nFaces * 3 entries containing the  edge adjacencies for each face in a mesh. Can be -1u to indicate an unused entry. Note: this can be computed from mesh data using _DirectXMesh_.
 * **statusCallback**: Since the atlas creation process can be very CPU intensive, this allows the programmer to specify a function to be called periodically to provide feedback status to the user. It should return ``S_OK`` to continue and ``E_ABORT`` to abort the current operation.
 * **callbackFrequency**: This lets you specify how often the callback will be invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY``.
 
