@@ -8,7 +8,8 @@ Create a UV atlas for a mesh. This function performs the same operation as [[UVA
         float gutter,
         const uint32_t *adjacency, const uint32_t *falseEdgeAdjacency,
         const float *pIMTArray,
-        std::function<HRESULT(float percentComplete)> statusCallBack, float callbackFrequency,
+        std::function<HRESULT(float percentComplete)> statusCallBack,
+        float callbackFrequency,
         DWORD options,
         std::vector<UVAtlasVertex>& vMeshOutVertexBuffer,
         std::vector<uint8_t>& vMeshOutIndexBuffer,
@@ -46,7 +47,7 @@ _vMeshOutVertexBuffer_, _vMeshOutIndexBuffer_: Resulting mesh data after UV atla
 
 _pvFacePartitioning_: A pointer to an array of the final face-partitioning data. Can be nullptr.
 
-_pvVertexRemapArray_: A pointer to the array of remapped vertices. Each array element identifies the original vertex each final vertex came from. The same original vertex can appear multiple times due to vertex splitting required, and the size of this vector is the same as the size of the _vMeshOutVertexBuffer_ vector. Note: This is the reverse definition of DirectXMesh's vertex remap arrays, so you _cannot_ use _FinializeVB_ with this remap array. See [UVAtlasApplyRemap].
+_pvVertexRemapArray_: A pointer to the array of remapped vertices. Each array element identifies the original vertex each final vertex came from. The same original vertex can appear multiple times due to vertex splitting required, and the size of this vector is the same as the size of the _vMeshOutVertexBuffer_ vector. Note: This is the reverse definition of DirectXMesh's vertex remap arrays, so you _cannot_ use _FinializeVB_ with this remap array. See [[UVAtlasApplyRemap]].
 
 _maxStretchOut_: Returns maximum stretch. Can be nullptr.
 
