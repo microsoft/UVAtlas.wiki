@@ -7,20 +7,20 @@ The majority of the header files here are intended for internal implementation o
 All the functions in the library are in the **DirectX** C++ namespace.
 
 # Functions
-* **UVAtlasCreate** - Create a UV atlas for a mesh. This function performs the same operation as  ``UVAtlasPartition`` then ``UVAtlasPack``.
+* [[UVAtlasCreate]] - Create a UV atlas for a mesh. This function performs the same operation as  ``UVAtlasPartition`` then ``UVAtlasPack``.
 
-* **UVAtlasPartition** - Create a UV atlas for a mesh, which is then followed by a call to ``UVAtlasPack``.
-* **UVAtlasPack** - Pack mesh partitioning data into an atlas from the partition created by ``UVAtlasPartition``.
+* [[UVAtlasPartition]] - Create a UV atlas for a mesh, which is then followed by a call to ``UVAtlasPack``.
+* [[UVAtlasPack]] - Pack mesh partitioning data into an atlas from the partition created by ``UVAtlasPartition``.
 
-* **UVAtlasComputeIMTFromPerVertexSignal** - Calculate per-triangle IMT's from from per-vertex data, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``. This function allows you to calculate the IMT based off of any value in a mesh (color, normal, etc).
+* [[UVAtlasComputeIMTFromPerVertexSignal]] - Calculate per-triangle IMT's from from per-vertex data, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``. This function allows you to calculate the IMT based off of any value in a mesh (color, normal, etc).
 
-* **UVAtlasComputeIMTFromSignal** - Calculates per-triangle IMT's from a custom application-specified signal that varies over the surface of the mesh (generally at a higher frequency than vertex data), to be used as input to  ``UVAtlasCreate`` or ``UVAtlasPartition``. The signal is evaluated via a user-specified callback function.
+* [[UVAtlasComputeIMTFromSignal]] - Calculates per-triangle IMT's from a custom application-specified signal that varies over the surface of the mesh (generally at a higher frequency than vertex data), to be used as input to  ``UVAtlasCreate`` or ``UVAtlasPartition``. The signal is evaluated via a user-specified callback function.
 
-* **UVAtlasComputeIMTFromTexture** - Calculates per-triangle IMT's from a texture mapped onto a mesh, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``.
+* [[UVAtlasComputeIMTFromTexture]] - Calculates per-triangle IMT's from a texture mapped onto a mesh, to be used as input to ``UVAtlasCreate`` or ``UVAtlasPartition``.
 
-* **UVAtlasComputeIMTFromPerTexelSignal** - Calculate per-triangle IMT's from per-texel data. This function is similar to ``UVAtlasComputeIMTFromTexture``, but can calculate higher dimensional values than 4.
+* [[UVAtlasComputeIMTFromPerTexelSignal]] - Calculate per-triangle IMT's from per-texel data. This function is similar to ``UVAtlasComputeIMTFromTexture``, but can calculate higher dimensional values than 4.
 
-* **UVAtlasApplyRemap** - This function applies a vertex remap from ``UVAtlasCreate`` or ``UVAtlasPartition`` to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
+* [[UVAtlasApplyRemap]] - This function applies a vertex remap from ``UVAtlasCreate`` or ``UVAtlasPartition`` to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
 
 # Structures
 ``UVAtlasVertex`` is the result output from the atlas creation, partition, and pack operations. It contains a position (which is taken from the original input data possibly with vertex duplication) with unique uv data which is the result of the isochart atlasing.
