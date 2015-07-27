@@ -22,6 +22,8 @@ All the functions in the library are in the **DirectX** C++ namespace.
 
 * [[UVAtlasApplyRemap]] - This function applies a vertex remap from ``UVAtlasCreate`` or ``UVAtlasPartition`` to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
 
+> Note: This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as ``FinializeVB``
+
 # Structures
 ``UVAtlasVertex`` is the result output from the atlas creation, partition, and pack operations. It contains a position (which is taken from the original input data possibly with vertex duplication) with unique uv data which is the result of the isochart atlasing.
 
@@ -38,22 +40,19 @@ The following standard parameters are used throughout the library:
 * **callbackFrequency**: This lets you specify how often the callback will be invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY``.
 
 # Adding to a VS solution
-In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate .vcxproj file to your solution. Note: This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as ``FinializeVB``
+In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate ``.vcxproj`` file to your solution.
 
-* _UVAtlas_2015_ is for Windows desktop applications building with VS 2015 
+* _UVAtlas_2015_ is for Windows desktop applications building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.
 * _UVAtlas_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher 
 * _UVAtlas_2012_ is for Windows desktop applications building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
-* _UVAtlas_2010_ is for Windows desktop applications building with VS 2010 using the Windows 8.1 SDK 
 * _UVAtlas_Windows10_ is for universal Windows apps building with VS 2015 targeting Windows 10 
 * _UVAtlas_Windows81_ is for Windows Store apps building with VS 2013 targeting Windows 8.1 
 * _UVAtlas_XboxOneXDK_ is for Xbox One exclusive apps building with VS 2012 using the Xbox One XDK 
 * _UVAtlas_XboxOneADK_ is for Xbox One hub apps building with VS 2012 using the Xbox One ADK
 
-In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a Windows Store app or Xbox One solution, you need to set Reference Assembly Output to false since UVAtlas is a static C++ library and not a WinRT component.
+In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a universal Windows app, Windows Store app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
- In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your sln file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the Additional Include Directories properties. Click Apply.
-
-When using VS 2010 with the [Windows 8.1 SDK](http://go.microsoft.com/fwlink/?LinkID=323507), you'll need to apply the [correct .props files](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx) to your projects as well as use the correct UVAtlas project.  
+ In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
 
 _Note: You'll likely want to add both DirectXTex and DirectXMesh to your solution as well, although it's not strictly required._
 
