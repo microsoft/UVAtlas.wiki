@@ -54,7 +54,11 @@ In your application's project, right-click on the **Project** and use "Reference
 
  In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
 
-_Note: You'll likely want to add both [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) to your solution as well, although it's not strictly required._
+See also the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx)
+
+http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx
+
+> You'll likely want to add both [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) to your solution as well, although it's not strictly required.
 
 # Reference
 Zhou et al, "Iso-charts: Stretch-driven Mesh Parameterization using Spectral Analysis", Eurographics Symposium on Geometry Processing (2004) [link](http://research.microsoft.com/en-us/um/people/johnsny/papers/isochart.pdf)
