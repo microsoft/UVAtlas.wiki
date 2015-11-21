@@ -51,7 +51,9 @@ The optional command-line switches are described in the following table.
 * **-nodds**: prevents extension renaming in exported materials. By default, texture filenames are converted from an existing image extension to .dds assuming they are going to be processed by 'texconv'. This flag prevents the renaming and leaves the original extension.
 
 * **-flip**: reverses the winding of faces 
-* **-fliptc**: reverses the winding of the faces and flips the texture coordinate (assumes no wrapping)
+* **-flipv**: inverts the v texture coordinate (Direct3D vs. OpenGL image orientation)
+* **-flipz**: negates the z component (RH vs. LH view systems)
+
 * **-o _filename_**: specifies output filename which is otherwise generated from the input file name. Use of this switch supports only one input file.
 
 * **-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
