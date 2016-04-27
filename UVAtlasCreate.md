@@ -55,7 +55,7 @@ _numChartsOut_: Returns number of charts created. Can be nullptr.
 
 # Example
 
-    std::unique_ptr<WaveFrontReader<uint16_t>> mesh( new WaveFrontReader<uint16_t>() );
+    auto mesh = std::make_unique<WaveFrontReader<uint16_t>>();
 
     if ( FAILED( mesh->Load( L"test.obj" ) ) )
        // Error
