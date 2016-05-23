@@ -16,3 +16,5 @@
 [DirectXMesh](https://github.com/Microsoft/DirectXMesh)
 
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
+
+[DirectXMath](https://github.com/Microsoft/DirectXMath/)
