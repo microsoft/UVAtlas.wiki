@@ -17,3 +17,7 @@ UVAtlas was formerly hosted on [CodePlex](https://uvatlas.codeplex.com/).
 
 # Porting from D3DX
 See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
+
+# Credits
+
+The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions Chris Messer, Steve Schroeder, Microsoft Research China, and the Bungie team.
