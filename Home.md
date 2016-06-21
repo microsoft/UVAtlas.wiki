@@ -20,4 +20,4 @@ See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without
 
 # Credits
 
-The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions Chris Messer, Steve Schroeder, Microsoft Research China, and the Bungie team.
+The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions from Chris Messer, Steve Schroeder, Microsoft Research China, and the Bungie team.
