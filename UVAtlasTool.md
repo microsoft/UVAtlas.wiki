@@ -5,7 +5,7 @@ _The original tool imported from legacy X files. This version imports from Wavef
 # Syntax
 ``UVAtlas.exe`` uses the following command syntax:
 
-    uvatlas [-q <level>] [-n <number>] [-st <float>] [-g <float>]
+    uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-c] [-t] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo] [-nodds] [-flip] [-flipv] [-flipz]
