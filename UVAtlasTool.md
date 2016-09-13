@@ -14,51 +14,55 @@ _The original tool imported from legacy X files. This version imports from Wavef
 The optional command-line switches are described in the following table.
 
 # Optional Switches Description 
-* **-q _level_**: sets quality level to DEFAULT, FAST or QUALITY. With DEFAULT, the tool uses QUALITY for meshes below a threshold, and FAST otherwise.
+**-r**: Input file names can contain wildcard characters (``?`` or ``*``). If this switch is used, subdirectories are also searched.
 
-* **-n _number_**: sets the maximum number of charts to generate. The default of 0 uses max-stretch as the limit. Note this is a soft limit.
+> The legacy DirectX SDK sample used ``-s``. We use ``-r`` to be more consistent with other command-line tools.
 
-* **-st _float_**: sets the maximum amount of stretch 0.0..1.0, defaulting to 0.16667
+**-q _level_**: sets quality level to DEFAULT, FAST or QUALITY. With DEFAULT, the tool uses QUALITY for meshes below a threshold, and FAST otherwise.
 
-* **-g _float_**: is the the gutter width between charts in texels, which defaults to 2.0
+**-n _number_**: sets the maximum number of charts to generate. The default of 0 uses max-stretch as the limit. Note this is a soft limit.
 
-* **-w**, **-h**: number texture width/height for the atlas, defaults to 512x512.
+**-st _float_**: sets the maximum amount of stretch 0.0..1.0, defaulting to 0.16667
 
-* **-ta**: when generating adjacency use topological adjacency (the default) 
-* **-ga**: when generating adjacency use geometric adjacency (uses epsilon of 1e-5f)
+**-g _float_**: is the the gutter width between charts in texels, which defaults to 2.0
 
-* **-nn**: generate normals weighted by angle 
-* **-na**: generate normals weighted by area 
-* **-ne**: generate normals weighted equally
+**-w**, **-h**: number texture width/height for the atlas, defaults to 512x512.
 
-* **-tt**: generate tangents. 
-* **-tb**: generate tangents and bi-tangents (aka bi-normals).
+**-ta**: when generating adjacency use topological adjacency (the default)   
+**-ga**: when generating adjacency use geometric adjacency (uses epsilon of 1e-5f)
 
-* **-cw**: faces are clockwise (defaults to counter-clockwise) for generating normal
+**-nn**: generate normals weighted by angle   
+**-na**: generate normals weighted by area   
+**-ne**: generate normals weighted equally
 
-* **-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
+**-tt**: generate tangents.   
+**-tb**: generate tangents and bi-tangents (aka bi-normals).
 
-* **-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
+**-cw**: faces are clockwise (defaults to counter-clockwise) for generating normal
 
-* **-it _filename_**: calculates IMT for the mesh using this texture map
+**-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
 
-* **-iv _channel_**: calculates IMT using per-vertex data where channel is NORMAL, COLOR, or TEXCOORD
+**-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
 
-* **-sdkmesh**: output an ``SDKMESH`` file (the default) 
-* **-cmo**: output a ``CMO`` file (requires normals, tangents and texture coordinates). 
-* **-vbo**: output a ``VBO`` file (requires normals and texture coordinates).
+**-it _filename_**: calculates IMT for the mesh using this texture file using ``dds``, ``tga``, ``hdr``, or a WIC-supported format (``bmp``, ``jpg``, ``png``, ``jxr``, etc.).
 
-* **-nodds**: prevents extension renaming in exported materials. By default, texture filenames are converted from an existing image extension to .dds assuming they are going to be processed by 'texconv'. This flag prevents the renaming and leaves the original extension.
+**-iv _channel_**: calculates IMT using per-vertex data where channel is NORMAL, COLOR, or TEXCOORD
 
-* **-flip**: reverses the winding of faces 
-* **-flipv**: inverts the v texture coordinate (Direct3D vs. OpenGL image orientation)
-* **-flipz**: negates the z component (RH vs. LH view systems)
+**-sdkmesh**: output an ``SDKMESH`` file (the default)   
+**-cmo**: output a ``CMO`` file (requires normals, tangents and texture coordinates).   
+**-vbo**: output a ``VBO`` file (requires normals and texture coordinates).
 
-* **-o _filename_**: specifies output filename which is otherwise generated from the input file name. Use of this switch supports only one input file.
+**-nodds**: prevents extension renaming in exported materials. By default, texture filenames are converted from an existing image extension to .dds assuming they are going to be processed by 'texconv'. This flag prevents the renaming and leaves the original extension.
 
-* **-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
+**-flip**: reverses the winding of faces   
+**-flipv**: inverts the v texture coordinate (Direct3D vs. OpenGL image orientation)   
+**-flipz**: negates the z component (RH vs. LH view systems)
 
-* **-nologo**: suppress copyright message
+**-o _filename_**: specifies output filename which is otherwise generated from the input file name. Use of this switch supports only one input file.
+
+**-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
+
+**-nologo**: suppress copyright message
 
 # Example
     uvatlas cup.obj -t -c
