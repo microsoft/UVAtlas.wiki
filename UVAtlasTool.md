@@ -68,3 +68,7 @@ The optional command-line switches are described in the following table.
     uvatlas cup.obj -t -c
 
 This loads the geometry in a Wavefront OBJ file 'cup.obj', generates normals (using weight by angle), generates an isochart, and then writes the result to cup.sdkmesh as well as a visualization to cup_texture.sdkmesh both using a material set that colors each face by which chart it belongs to in the atlas.
+
+# Remarks
+
+Support for [OpenEXR](http://www.openexr.com/) (``EXR``) can be added to the *uvatlas* utility for the ``-it`` switch. Uncomment ``#define USE_OPENEXR`` in the source, and add the DirectXTex auxiliary module to the project. See [Adding OpenEXR](https://github.com/Microsoft/DirectXTex/wiki/Adding-OpenEXR) for more details including building the OpenEXR library.
