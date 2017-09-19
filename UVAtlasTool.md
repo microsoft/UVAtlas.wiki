@@ -9,7 +9,9 @@ _The original tool imported from legacy X files. This version imports from Wavef
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-c] [-t] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo] [-nodds] [-flip] [-flipv] [-flipz]
-    [-o <filename] [-y] [-nologo] <file-name(s)>
+    [-o <filename] [-y]
+    [-nologo] [-flist <filename>]
+    <file-name(s)>
 
 The optional command-line switches are described in the following table.
 
@@ -62,7 +64,9 @@ The optional command-line switches are described in the following table.
 
 **-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
 
-**-nologo**: suppress copyright message
+**-nologo**: suppress copyright message.
+
+**-flist _filename_**: Uses the provided filename as a text file containing a list of input files (one per line). Ignores lines that begin with ``#`` (used for comments). Does not support providing additional command-line arguments or the use of filename wildcards.
 
 # Example
     uvatlas cup.obj -t -c
