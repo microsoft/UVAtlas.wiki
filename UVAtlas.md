@@ -66,7 +66,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
  <tr>
   <td>UVAtlas_2015_Win10</td>
-  <td>Windows desktop applications for Windows 10 building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with Windows SDK (14393).</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with Windows SDK (14393).</td>
  </tr>
  <tr>
   <td>UVAtlas_Windows10_2015</td>
