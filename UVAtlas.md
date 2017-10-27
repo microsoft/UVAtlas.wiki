@@ -45,7 +45,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 <table>
  <tr>
   <td>UVAtlas_2017_Win10</td>
-  <td>Windows desktop applications for Windows 10 building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
  </tr>
  <tr>
   <td>UVAtlas_Windows10</td>
