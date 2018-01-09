@@ -29,14 +29,28 @@ All the functions in the library are in the **DirectX** C++ namespace.
 
 # Parameters
 The following standard parameters are used throughout the library:
-* **indices**: A 16-bit or 32-bit indexed description of the triangles in a mesh. This must have 3 * nFaces entries, and every group of 3 describes the vertices for a triangle face.
+* **indices**: A 16-bit or 32-bit indexed description of the triangles in a mesh. This must have ``3 * nFaces`` entries, and every group of 3 describes the vertices for a triangle face.
+  * An entry of ``-1u`` is reserved as 'unused' (Direct3D interprets this special value as a strip restart). Any face containing one or more ``-1u`` entries is considered an 'unused' face.
+
 * **indexFormat**: If using 16-bit indices, use ``DXGI_FORMAT_R16_UINT``. If using 32-bit indices, use ``DXGI_FORMAT_R32_UINT``. No other value is supported.
+
 * **nFaces**: Number of faces in the mesh.
-* **positions**: The vertex positions of the mesh as indexed by entries in indices. This must have nVerts entries.
-* **texcoords**: The UV texture coordinates of the mesh as indexed by entries in indices. This must have nVerts entries.
-* **nVerts: Number of vertices in the mesh.
-* **adjacency**: A 32-bit index array with nFaces * 3 entries containing the  edge adjacencies for each face in a mesh. Can be -1u to indicate an unused entry. Note: this can be computed from mesh data using _DirectXMesh_.
+
+* **positions**: The vertex positions of the mesh as indexed by entries in _indices_. This must have _nVerts_ entries.
+
+* **texcoords**: The UV texture coordinates of the mesh as indexed by entries in _indices_. This must have _nVerts_ entries.
+
+* **nVerts**: Number of vertices in the mesh.
+
+* **adjacency**: A 32-bit index array with ``nFaces * 3`` entries containing the  edge adjacencies for each face in a mesh.
+  * Each triple describes the adjacent face triangles for a given face in the following edge order: ``(v1v2 / v2v3 / v3v1)``.
+  * Should be set to ``-1u`` to indicate an unused entry (i.e. there is no adjacent triangle on that edge)
+  * These are in the same face order as the _indices_ array.
+
+> Note: This can be computed from mesh data using _DirectXMesh_.
+
 * **statusCallback**: Since the atlas creation process can be very CPU intensive, this allows the programmer to specify a function to be called periodically to provide feedback status to the user. It should return ``S_OK`` to continue and ``E_ABORT`` to abort the current operation.
+
 * **callbackFrequency**: This lets you specify how often the callback will be invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY``.
 
 # Adding to a VS solution
