@@ -2,8 +2,6 @@ This function applies a vertex remap from [[UVAtlasCreate]] or [[UVAtlasPartitio
 
 The data from the uv texture coordinates in _vMeshOutVertexBuffer_ must be merged into the final VB after applying the remap.
 
-**Note:** This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as _FinializeVB_.
-
     HRESULT UVAtlasApplyRemap(
         const void* vbin, size_t stride, size_t nVerts,
         size_t nNewVerts, const uint32_t* vertexRemap, void* vbout );
