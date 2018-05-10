@@ -71,7 +71,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2017, use of the [15.3 update](https://blogs.msdn.microsoft.com/chuckw/2017/08/14/visual-studio-2017-15-3-update/) or later is recommended.
+> For VS 2017, use of the [15.4 update](https://blogs.msdn.microsoft.com/chuckw/2017/10/11/windows-10-fall-creators-update-sdk/) or later is recommended.
 
 <table>
  <tr>
@@ -93,19 +93,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 </table>
 
 > For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
-
-<table>
- <tr>
-  <td>UVAtlas_2013</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.</td>
- </tr>
- <tr>
-  <td>UVAtlas_Windows81</td>
-  <td>Windows Store apps building with VS 2013 targeting Windows 8.1.</td>
- </tr>
-</table>
-
-> For VS 2013, use of the [Update 5](https://blogs.msdn.microsoft.com/chuckw/2015/07/20/visual-studio-2013-update-5/) is recommended.
 
 In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a universal Windows app, Windows Store app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
