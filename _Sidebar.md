@@ -1,6 +1,5 @@
 # For Use
 * Universal Windows Platform apps
-* Windows 8.1 Store apps
 * Windows desktop apps
 * Windows 7
 * Windows Vista
@@ -9,7 +8,6 @@
 # For Development
 * Visual Studio 2017
 * Visual Studio 2015
-* Visual Studio 2013
 * Xbox One XDK
 
 # Related Projects
