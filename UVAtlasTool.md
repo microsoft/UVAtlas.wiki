@@ -7,8 +7,8 @@ _The original tool imported from legacy X files. This version imports from Wavef
 
     uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
-    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-c] [-t] [-it <filename>]
-    [-iv <channel>] [-sdkmesh | -cmo | -vbo] [-nodds] [-flip] [-flipv] [-flipz]
+    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-ib32] [-c] [-t] [-it <filename>]
+    [-iv <channel>] [-sdkmesh | -cmo | -vbo] [-nodds] [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-y]
     [-nologo] [-flist <filename>]
     <file-name(s)>
@@ -42,6 +42,8 @@ The optional command-line switches are described in the following table.
 
 **-cw**: faces are clockwise (defaults to counter-clockwise) for generating normal
 
+**-ib32**: Forces the use of 32-bit indices for ``SDKMESH`` output. By default it will attempt to write 16-bit indices if possible. This switch is not supported by ``CMO`` or ``VBO``.
+
 **-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
 
 **-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
@@ -57,6 +59,7 @@ The optional command-line switches are described in the following table.
 **-nodds**: prevents extension renaming in exported materials. By default, texture filenames are converted from an existing image extension to .dds assuming they are going to be processed by 'texconv'. This flag prevents the renaming and leaves the original extension.
 
 **-flip**: reverses the winding of faces   
+**-flipu**: inverts the u texture coordinate   
 **-flipv**: inverts the v texture coordinate (Direct3D vs. OpenGL image orientation)   
 **-flipz**: negates the z component (RH vs. LH view systems)
 
