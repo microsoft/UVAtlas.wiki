@@ -1,13 +1,15 @@
 Pack mesh partitioning data into an atlas from the partition created by [[UVAtlasPartition]]
 
-    HRESULT UVAtlasPack(
-        std::vector<UVAtlasVertex>& vMeshVertexBuffer,
-        std::vector<uint8_t>& vMeshIndexBuffer, DXGI_FORMAT indexFormat,
-        size_t width, size_t height,
-        float gutter,
-        const std::vector<uint32_t>& vPartitionResultAdjacency,
-        std::function<HRESULT(float percentComplete)> statusCallBack,
-        float callbackFrequency);
+```cpp
+HRESULT UVAtlasPack(
+    std::vector<UVAtlasVertex>& vMeshVertexBuffer,
+    std::vector<uint8_t>& vMeshIndexBuffer, DXGI_FORMAT indexFormat,
+    size_t width, size_t height,
+    float gutter,
+    const std::vector<uint32_t>& vPartitionResultAdjacency,
+    std::function<HRESULT(float percentComplete)> statusCallBack,
+    float callbackFrequency);
+```
 
 # Parameters
 

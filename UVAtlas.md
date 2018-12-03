@@ -1,7 +1,11 @@
-UVAtlas implements the same isochart atlas algorithm as was present in the deprecated D3DX9 utility library. For an overview of this technology, see the Direct3D 9 documentation on [MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/bb206321.aspx).
+UVAtlas implements the same isochart atlas algorithm as was present in the deprecated D3DX9 utility library. For an overview of this technology, see the Direct3D 9 documentation on [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas).
 
 # Headers
 The majority of the header files here are intended for internal implementation of the library only. Only the **Inc** folder is meant as a 'public' header for the library.
+
+```cpp
+#include "UVAtlas.h"
+```
 
 # Namespace
 All the functions in the library are in the **DirectX** C++ namespace.
@@ -22,7 +26,7 @@ All the functions in the library are in the **DirectX** C++ namespace.
 
 * [[UVAtlasApplyRemap]] - This function applies a vertex remap from ``UVAtlasCreate`` or ``UVAtlasPartition`` to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
 
-> Note: This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as ``FinializeVB``
+> This is the reverse definition of DirectXMesh's vertex remap arrays so this is not the same function as ``FinializeVB``
 
 # Structures
 ``UVAtlasVertex`` is the result output from the atlas creation, partition, and pack operations. It contains a position (which is taken from the original input data possibly with vertex duplication) with unique uv data which is the result of the isochart atlasing.
@@ -94,7 +98,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 > For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
 
-In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a universal Windows app, Windows Store app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
+In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a Universal Windows Platform (UWP) app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
  In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
 

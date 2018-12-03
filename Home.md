@@ -4,7 +4,7 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
 
-See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-return-of-the-isochart.aspx) and [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/bb206321.aspx) for an overview.
+See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-return-of-the-isochart.aspx) and [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas) for an overview.
 
 [[UVAtlas]] library
 
@@ -20,4 +20,4 @@ See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without
 
 # Credits
 
-The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions from Chris Messer, Steve Schroeder, Microsoft Research China, and Team Bungie.
+The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions from Chris Messer, Steve Schroeder, Microsoft Research China, and Team Bungie

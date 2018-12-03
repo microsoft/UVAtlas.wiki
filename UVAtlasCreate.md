@@ -1,21 +1,23 @@
 Create a UV atlas for a mesh. This function performs the same operation as [[UVAtlasPartition]] then [[UVAtlasPack]].
 
-    HRESULT UVAtlasCreate(
-        const XMFLOAT3* positions, size_t nVerts,
-        const void* indices, indexFormat, size_t nFaces,
-        size_t maxChartNumber, float maxStretch,
-        size_t width, size_t height,
-        float gutter,
-        const uint32_t *adjacency, const uint32_t *falseEdgeAdjacency,
-        const float *pIMTArray,
-        std::function<HRESULT(float percentComplete)> statusCallBack,
-        float callbackFrequency,
-        DWORD options,
-        std::vector<UVAtlasVertex>& vMeshOutVertexBuffer,
-        std::vector<uint8_t>& vMeshOutIndexBuffer,
-        std::vector<uint32_t>* pvFacePartitioning = nullptr,
-        std::vector<uint32_t>* pvVertexRemapArray = nullptr,
-        float *maxStretchOut = nullptr, size_t *numChartsOut = nullptr);
+```cpp
+HRESULT UVAtlasCreate(
+    const XMFLOAT3* positions, size_t nVerts,
+    const void* indices, indexFormat, size_t nFaces,
+    size_t maxChartNumber, float maxStretch,
+    size_t width, size_t height,
+    float gutter,
+    const uint32_t *adjacency, const uint32_t *falseEdgeAdjacency,
+    const float *pIMTArray,
+    std::function<HRESULT(float percentComplete)> statusCallBack,
+    float callbackFrequency,
+    DWORD options,
+    std::vector<UVAtlasVertex>& vMeshOutVertexBuffer,
+    std::vector<uint8_t>& vMeshOutIndexBuffer,
+    std::vector<uint32_t>* pvFacePartitioning = nullptr,
+    std::vector<uint32_t>* pvVertexRemapArray = nullptr,
+    float *maxStretchOut = nullptr, size_t *numChartsOut = nullptr);
+```
 
 # Parameters
 
@@ -55,56 +57,58 @@ _numChartsOut_: Returns number of charts created. Can be nullptr.
 
 # Example
 
-    auto mesh = std::make_unique<WaveFrontReader<uint16_t>>();
+```cpp
+auto mesh = std::make_unique<WaveFrontReader<uint16_t>>();
 
-    if ( FAILED( mesh->Load( L"test.obj" ) ) )
-       // Error
+if ( FAILED( mesh->Load( L"test.obj" ) ) )
+   // Error
 
-    size_t nFaces = mesh->indices.size() / 3;
-    size_t nVerts = mesh->vertices.size();
+size_t nFaces = mesh->indices.size() / 3;
+size_t nVerts = mesh->vertices.size();
 
-    std::unique_ptr<XMFLOAT3[]> pos( new XMFLOAT3[ nVerts ] );
-    for( size_t j = 0; j < nVerts; ++j )
-       pos[ j ] = mesh->vertices[ j ].position;
+std::unique_ptr<XMFLOAT3[]> pos( new XMFLOAT3[ nVerts ] );
+for( size_t j = 0; j < nVerts; ++j )
+   pos[ j ] = mesh->vertices[ j ].position;
 
-    std::unique_ptr<uint32_t[]> adj( new uint32_t[ mesh->indices.size() ] );
-    if ( FAILED( GenerateAdjacencyAndPointReps( &mesh->indices.front(), nFaces,
-       pos.get(), nVerts, 0.f, nullptr, adj.get() ) ) )
-       // Error
+std::unique_ptr<uint32_t[]> adj( new uint32_t[ mesh->indices.size() ] );
+if ( FAILED( GenerateAdjacencyAndPointReps( &mesh->indices.front(), nFaces,
+   pos.get(), nVerts, 0.f, nullptr, adj.get() ) ) )
+   // Error
 
-    std::vector<UVAtlasVertex> vb;
-    std::vector<uint8_t> ib;
-    std::vector<uint32_t> remap;
-    HRESULT hr = UVAtlasCreate( pos.get(), nVerts,
-       &mesh->indices.front(), DXGI_FORMAT_R16_UINT, nFaces,
-       0, 0.f, 512, 512, 1.f,
-       adj.get(), nullptr, nullptr,
-       nullptr, UVATLAS_DEFAULT_CALLBACK_FREQUENCY,
-       UVATLAS_DEFAULT, vb, ib,
-       nullptr, &remap );
-    if (FAILED(hr))
-       // Error
+std::vector<UVAtlasVertex> vb;
+std::vector<uint8_t> ib;
+std::vector<uint32_t> remap;
+HRESULT hr = UVAtlasCreate( pos.get(), nVerts,
+   &mesh->indices.front(), DXGI_FORMAT_R16_UINT, nFaces,
+   0, 0.f, 512, 512, 1.f,
+   adj.get(), nullptr, nullptr,
+   nullptr, UVATLAS_DEFAULT_CALLBACK_FREQUENCY,
+   UVATLAS_DEFAULT, vb, ib,
+   nullptr, &remap );
+if (FAILED(hr))
+   // Error
 
-    size_t nTotalVerts = vb.size();
-    std::unique_ptr<WaveFrontReader<uint16_t>::Vertex> newVB(
-       new WaveFrontReader<uint16_t>::Vertex[ nTotalVerts ] );
+size_t nTotalVerts = vb.size();
+std::unique_ptr<WaveFrontReader<uint16_t>::Vertex> newVB(
+   new WaveFrontReader<uint16_t>::Vertex[ nTotalVerts ] );
 
-    hr = UVAtlasApplyRemap( &mesh->vertices.front(),
-        sizeof(WaveFrontReader<uint16_t>::Vertex),
-        nVerts, nTotalVerts,
-        &remap.front(), newVB.get();
-    if (FAILED(hr))
-       // Error
+hr = UVAtlasApplyRemap( &mesh->vertices.front(),
+    sizeof(WaveFrontReader<uint16_t>::Vertex),
+    nVerts, nTotalVerts,
+    &remap.front(), newVB.get();
+if (FAILED(hr))
+   // Error
 
-    // Merge the UV data into the final VB
-    for( size_t j = 0; j < nTotalVerts; ++j )
-        newVB[ j ].textureCoordinate = vb[ j ].uv;
+// Merge the UV data into the final VB
+for( size_t j = 0; j < nTotalVerts; ++j )
+    newVB[ j ].textureCoordinate = vb[ j ].uv;
 
-    auto newIB = reinterpret_cast<const uint16_t*>( &ib.front() );
+auto newIB = reinterpret_cast<const uint16_t*>( &ib.front() );
+```
 
 # Remarks
 
 UVAtlas can partition mesh geometry two ways:
 
-* Based on the number of charts 
+* Based on the number of charts
 * Based on the maximum allowed stretch. If the maximum allowed stretch is 0, each triangle will likely be in its own chart

@@ -1,17 +1,19 @@
 Calculate per-triangle IMT's from per-texel data. This function is similar to [[UVAtlasComputeIMTFromTexture]], but can calculate higher dimensional values than 4.
 
-    HRESULT UVAtlasComputeIMTFromPerTexelSignal(
-        const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
-        const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
-        const float *pTexelSignal, size_t width, size_t height,
-        size_t signalDimension, size_t nComponents,
-        DWORD options,
-        std::function<HRESULT(float percentComplete)> statusCallBack,
-        float* pIMTArray);
+```cpp
+HRESULT UVAtlasComputeIMTFromPerTexelSignal(
+    const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
+    const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
+    const float *pTexelSignal, size_t width, size_t height,
+    size_t signalDimension, size_t nComponents,
+    DWORD options,
+    std::function<HRESULT(float percentComplete)> statusCallBack,
+    float* pIMTArray);
+```
 
 # Parameters
 
-_pTexelSignal_: A float array of _width_ * _height_ * _nComponents_ in size. 
+_pTexelSignal_: A float array of _width_ * _height_ * _nComponents_ in size.
 
 _signalDimension_: How many floats per texel to use in calculating the IMT.
 

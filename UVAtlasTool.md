@@ -1,4 +1,4 @@
-This UVAtlas sample is an implementation of the **uvatlas** command-line sample from the DirectX SDK using UVAtlas, DirectXTex, and DirectXMesh rather than D3DX. This tool imports geometry and generates an isochart mesh.
+This UVAtlas sample is an implementation of the **uvatlas** command-line sample from the legacy DirectX SDK using UVAtlas, DirectXTex, and DirectXMesh rather than the deprecated D3DX library. This tool imports geometry and generates an isochart mesh.
 
 _The original tool imported from legacy X files. This version imports from Wavefront OBJ or VBO files._
 
@@ -15,7 +15,7 @@ _The original tool imported from legacy X files. This version imports from Wavef
 
 The optional command-line switches are described in the following table.
 
-# Optional Switches Description 
+# Optional Switches Description
 **-r**: Input file names can contain wildcard characters (``?`` or ``*``). If this switch is used, subdirectories are also searched.
 
 > The legacy DirectX SDK sample used ``-s``. We use ``-r`` to be more consistent with other command-line tools.

@@ -1,14 +1,16 @@
 Calculates per-triangle IMT's from a custom application-specified signal that varies over the surface of the mesh (generally at a higher frequency than vertex data), to be used as input to [[UVAtlasCreate]] or [[UVAtlasPartition]]. The signal is evaluated via a user-specified callback function.
 
-    HRESULT UVAtlasComputeIMTFromSignal(
-        const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
-        const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
-        size_t signalDimension, float maxUVDistance,
-        std::function <HRESULT(const DirectX::XMFLOAT2 *uv, size_t primitiveID,
-            size_t signalDimension, void* userData, float* signalOut)> signalCallback,
-        void *userData,
-        std::function<HRESULT(float percentComplete)> statusCallBack,
-        float* pIMTArray);
+```cpp
+HRESULT UVAtlasComputeIMTFromSignal(
+    const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
+    const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
+    size_t signalDimension, float maxUVDistance,
+    std::function <HRESULT(const DirectX::XMFLOAT2 *uv, size_t primitiveID,
+        size_t signalDimension, void* userData, float* signalOut)> signalCallback,
+    void *userData,
+    std::function<HRESULT(float percentComplete)> statusCallBack,
+    float* pIMTArray);
+```
 
 # Parameters
 

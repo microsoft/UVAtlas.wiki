@@ -1,12 +1,14 @@
 Calculates per-triangle IMT's from a texture mapped onto a mesh, to be used as input to [[UVAtlasCreate]] or [[UVAtlasPartition]].
 
-    HRESULT UVAtlasComputeIMTFromTexture(
-        const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
-        const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
-        const float* pTexture, size_t width, size_t height,
-        DWORD options,
-        std::function<HRESULT(float percentComplete)> statusCallBack,
-        float* pIMTArray);
+```cpp
+HRESULT UVAtlasComputeIMTFromTexture(
+    const XMFLOAT3* positions, const XMFLOAT2* texcoords, size_t nVerts,
+    const void* indices, DXGI_FORMAT indexFormat, size_t nFaces,
+    const float* pTexture, size_t width, size_t height,
+    DWORD options,
+    std::function<HRESULT(float percentComplete)> statusCallBack,
+    float* pIMTArray);
+```
 
 # Parameters
 
