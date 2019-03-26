@@ -4,7 +4,7 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
 
-See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-return-of-the-isochart.aspx) and [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas) for an overview.
+See this [blog post](https://walbourn.github.io/uvatlas-return-of-the-isochart/) and [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas) for an overview.
 
 [[UVAtlas]] library
 
@@ -16,7 +16,7 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2014/11/14/uvatlas-r
 UVAtlas was formerly hosted on [CodePlex](https://uvatlas.codeplex.com/).
 
 # Porting from D3DX
-See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
+See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
 # Credits
 
