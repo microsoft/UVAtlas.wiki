@@ -62,8 +62,15 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 <table>
  <tr>
+  <td>UVAtlas_2019_Win10</td>
+  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2019 Community, Professional or higher with the Windows 10 SDK (17763).</td>
+ </tr>
+</table>
+
+<table>
+ <tr>
   <td>UVAtlas_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
+  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
  </tr>
  <tr>
   <td>UVAtlas_Windows10</td>
@@ -75,16 +82,16 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2017, use of the [15.8 update](https://walbourn.github.io/vs-2017-15-8-update/) or [15.9 update]() is recommended.
+> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) is recommended.
 
 <table>
  <tr>
   <td>UVAtlas_2015</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
+  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
  </tr>
  <tr>
   <td>UVAtlas_2015_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with Windows SDK (14393).</td>
+  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with Windows SDK (14393).</td>
  </tr>
  <tr>
   <td>UVAtlas_Windows10_2015</td>
