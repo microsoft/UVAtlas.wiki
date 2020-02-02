@@ -65,6 +65,10 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
   <td>UVAtlas_2019_Win10</td>
   <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2019 Community, Professional or higher with the Windows 10 SDK (17763) or later.</td>
  </tr>
+ <tr>
+  <td>UVAtlas_Windows10_2019</td>
+  <td>Universal Windows Platform (UWP) apps building with VS 2019 with the latest install Windows 10 SDK.</td>
+ </tr>
 </table>
 
 <table>
@@ -73,8 +77,8 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
   <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
  </tr>
  <tr>
-  <td>UVAtlas_Windows10</td>
-  <td>Universal Windows Platform (UWP) apps building with VS 2017 with the Windows 10 SDK (17763).<br /><I>The Windows SDK (14393) is also required unless you modify the minimum supported OS setting</I>.</td>
+  <td>UVAtlas_Windows10_2017</td>
+  <td>Universal Windows Platform (UWP) apps building with VS 2017 with the Windows 10 SDK (17763).</td>
  </tr>
  <tr>
   <td>UVAtlas_XboxOneXDK_2017</td>
@@ -83,27 +87,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 </table>
 
 > For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) is recommended.
-
-<table>
- <tr>
-  <td>UVAtlas_2015</td>
-  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
- </tr>
- <tr>
-  <td>UVAtlas_2015_Win10</td>
-  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher with Windows SDK (14393).</td>
- </tr>
- <tr>
-  <td>UVAtlas_Windows10_2015</td>
-  <td>Universal Windows Platform (UWP) apps building with VS 2015 with the Windows 10 SDK (14393).<br /></td>
- </tr>
- <tr>
-  <td>UVAtlas_XboxOneXDK_2015</td>
-  <td>Xbox One exclusive apps building with VS 2015 using the Xbox One XDK.</td>
- </tr>
-</table>
-
-> For VS 2015, use of the [Update 3](https://walbourn.github.io/visual-studio-2015-update-3/) is recommended.
 
 In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a Universal Windows Platform (UWP) app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
