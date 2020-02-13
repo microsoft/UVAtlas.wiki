@@ -1,3 +1,5 @@
+[![uvatlastool.exe](https://img.shields.io/github/downloads/Microsoft/UVAtlas/latest/uvatlastool.exe?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest/download/uvatlastool.exe)
+
 This UVAtlas sample is an implementation of the **uvatlas** command-line sample from the legacy DirectX SDK using UVAtlas, DirectXTex, and DirectXMesh rather than the deprecated D3DX library. This tool imports geometry and generates an isochart mesh.
 
 _The original tool imported from legacy X files. This version imports from Wavefront OBJ or VBO files._
