@@ -1,5 +1,9 @@
 http://go.microsoft.com/fwlink/?LinkID=512686
 
+[![GitHub All Releases](https://img.shields.io/github/downloads/Microsoft/UVAtlas/total?style=for-the-badge) ![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/UVAtlas?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest)
+
+![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/UVAtlas?style=for-the-badge)
+
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas.
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
