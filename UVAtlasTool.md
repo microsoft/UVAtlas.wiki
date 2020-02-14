@@ -10,7 +10,7 @@ _The original tool imported from legacy X files. This version imports from Wavef
     uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-ib32] [-c] [-t] [-it <filename>]
-    [-iv <channel>] [-sdkmesh | -cmo | -vbo] [-nodds] [-flip] [-flipu] [-flipv] [-flipz]
+    [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds] [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-y]
     [-nologo] [-flist <filename>]
     <file-name(s)>
@@ -55,8 +55,10 @@ The optional command-line switches are described in the following table.
 **-iv _channel_**: calculates IMT using per-vertex data where channel is NORMAL, COLOR, or TEXCOORD
 
 **-sdkmesh**: output an ``SDKMESH`` file (the default)   
-**-cmo**: output a ``CMO`` file (requires normals, tangents and texture coordinates).   
-**-vbo**: output a ``VBO`` file (requires normals and texture coordinates).
+**-sdkmesh2**: output an ``SDKMESH`` file with PBR materials   
+**-cmo**: output a Visual Studio ``CMO`` file (requires normals, tangents and texture coordinates)   
+**-vbo**: output a ``VBO`` file (requires normals and texture coordinates)   
+**-wf**: output a WaveFront Object ``OBJ`` file
 
 **-nodds**: prevents extension renaming in exported materials. By default, texture filenames are converted from an existing image extension to .dds assuming they are going to be processed by 'texconv'. This flag prevents the renaming and leaves the original extension.
 
