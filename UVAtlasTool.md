@@ -10,7 +10,8 @@ _The original tool imported from legacy X files. This version imports from WaveF
     uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-ib32] [-c] [-t] [-it <filename>]
-    [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds] [-flip] [-flipu] [-flipv] [-flipz]
+    [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
+    [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-y]
     [-nologo] [-flist <filename>]
     <file-name(s)>
