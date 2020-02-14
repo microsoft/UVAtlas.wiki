@@ -2,7 +2,7 @@
 
 This UVAtlas sample is an implementation of the **uvatlas** command-line sample from the legacy DirectX SDK using UVAtlas, DirectXTex, and DirectXMesh rather than the deprecated D3DX library. This tool imports geometry and generates an isochart mesh.
 
-_The original tool imported from legacy X files. This version imports from Wavefront OBJ or VBO files._
+_The original tool imported from legacy X files. This version imports from WaveFront Object (OBJ) or VBO files._
 
 # Syntax
 ``UVAtlas.exe`` uses the following command syntax:
