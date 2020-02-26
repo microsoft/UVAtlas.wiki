@@ -101,7 +101,7 @@ Alternatively you can use [NuGet](https://docs.microsoft.com/en-us/nuget/what-is
 
 <table>
  <tr>
-  <td><a href="uvatlas_desktop_2017">https://www.nuget.org/packages/uvatlas_desktop_2017/</a></td>
+  <td><a href="https://www.nuget.org/packages/uvatlas_desktop_2017/">uvatlas_desktop_2017</a></td>
   <td>This NuGet is configured for Windows desktop C++ applications building with VS 2017 or VS 2019 Community/Professional or higher for Windows 7 Service Pack 1 or later.</td>
  </tr>
 </table>
