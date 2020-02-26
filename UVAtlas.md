@@ -96,6 +96,13 @@ See also the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexi
 
 > You'll likely want to add both [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) to your solution as well, although it's not strictly required.
 
+## Using NuGet package manager
+Alternatively you can use NuGet to install the UVatlas package. Use *Project / Manage NuGet Packages...* then select "Online" and search for "UVAtlas".
+
+* Use Id: [uvatlas_desktop_2017](https://www.nuget.org/packages/uvatlas_desktop_2017/) for Windows desktop C++ applications building with VS 2017 or VS 2019 Community/Professional or higher for Windows 7 Service Pack 1 or later..
+
+You should use the NuGet interface to check for updates if you have an older version installed.
+
 # Reference
 Zhou et al, "Iso-charts: Stretch-driven Mesh Parameterization using Spectral Analysis", Eurographics Symposium on Geometry Processing (2004) [link](http://research.microsoft.com/en-us/um/people/johnsny/papers/isochart.pdf)
 
