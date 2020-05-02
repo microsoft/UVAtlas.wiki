@@ -7,7 +7,8 @@ _The original tool imported from legacy X files. This version imports from WaveF
 # Syntax
 ``UVAtlas.exe`` uses the following command syntax:
 
-    uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
+```
+uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-ib32] [-c] [-t] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
@@ -15,6 +16,7 @@ _The original tool imported from legacy X files. This version imports from WaveF
     [-o <filename] [-l] [-y]
     [-nologo] [-flist <filename>]
     <file-name(s)>
+```
 
 The optional command-line switches are described in the following table.
 
@@ -79,9 +81,12 @@ The optional command-line switches are described in the following table.
 **-flist _filename_**: Uses the provided filename as a text file containing a list of input files (one per line). Ignores lines that begin with ``#`` (used for comments). Does not support providing additional command-line arguments or the use of filename wildcards.
 
 # Example
-    uvatlas cup.obj -t -c
 
-This loads the geometry in a Wavefront OBJ file 'cup.obj', generates normals (using weight by angle), generates an isochart, and then writes the result to cup.sdkmesh as well as a visualization to cup_texture.sdkmesh both using a material set that colors each face by which chart it belongs to in the atlas.
+```
+uvatlas cup.obj -t -c
+```
+
+This loads the geometry in a Wavefront OBJ file 'cup.obj', generates normals (using weight by angle), generates an isochart, and then writes the result to ``cup.sdkmesh`` as well as a visualization to ``cup_texture.sdkmesh`` both using a material set that colors each face by which chart it belongs to in the atlas.
 
 # Remarks
 
