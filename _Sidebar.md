@@ -21,3 +21,7 @@
 # Tools
 
 [Test Suite](https://github.com/walbourn/uvatlastest/wiki)
+
+[Content Exporter](https://github.com/walbourn/contentexporter)
+
+[DxCapsViewer](https://walbourn.github.io/directx-caps-viewer-update/)
