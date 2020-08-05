@@ -8,12 +8,14 @@ _The original tool imported from legacy X files. This version imports from WaveF
 ``UVAtlas.exe`` uses the following command syntax:
 
 ```
-uvatlas [-r] [-q <level>] [-n <number>] [-st <float>] [-g <float>]
+uvatlas [-r]
+    [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-w <number>] [-h <number>]
-    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw] [-ib32] [-c] [-t] [-it <filename>]
+    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw]  [-c] [-t] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
     [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-l] [-y]
+    [-ib32] [-fn <format>] [-fuv <format>] [-fc <format>]
     [-nologo] [-flist <filename>]
     <file-name(s)>
 ```
@@ -47,8 +49,6 @@ The optional command-line switches are described in the following table.
 
 **-cw**: faces are clockwise (defaults to counter-clockwise) for generating normal
 
-**-ib32**: Forces the use of 32-bit indices for ``SDKMESH`` output. By default it will attempt to write 16-bit indices if possible. This switch is not supported by ``CMO`` or ``VBO``.
-
 **-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
 
 **-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
@@ -75,6 +75,14 @@ The optional command-line switches are described in the following table.
 **-l**: Forces the output path & filename to all lower-case. *Windows file system is case-insensitive by default, but some programs like git are case-sensitive*.
 
 **-y**: overwrite existing output file if any. By default, the tool will abort if the output file already exists.
+
+**-ib32**: Forces the use of 32-bit indices for ``SDKMESH`` output. By default it will attempt to write 16-bit indices if possible. This switch is not supported by ``CMO`` or ``VBO``.
+
+**-fn**: Sets the format for writing vertex normals/tangents/bi-normals for `SDKMESH`` output: ``float3`` (the default), ``float16_4``, or ``r11g11b10``. This switch is not supported by ``CMO`` or ``VBO``.
+
+**-fuv**: Sets the format for writing vertex texture coordinates for `SDKMESH`` output: ``float2`` (the default) or ``float16_2``. This switch is not supported by ``CMO`` or ``VBO``.
+
+**-fc**: Sets the format for writing vertex color for `SDKMESH`` output: ``bgra`` (the default), ``rgba``, ``float4``, ``float16_4``, ``rgba_10`` or ``r11g11b10``. This switch is not supported by ``CMO`` or ``VBO``.
 
 **-nologo**: suppress copyright message.
 
