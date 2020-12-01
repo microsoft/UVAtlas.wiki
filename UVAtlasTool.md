@@ -10,6 +10,7 @@ _The original tool imported from legacy X files. This version imports from WaveF
 ```
 uvatlas [-r]
     [-q <level>] [-n <number>] [-st <float>] [-g <float>]
+    [-lms] [-lfs]
     [-w <number>] [-h <number>]
     [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw]  [-c] [-t] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
@@ -34,6 +35,8 @@ The optional command-line switches are described in the following table.
 **-st _float_**: sets the maximum amount of stretch 0.0..1.0, defaulting to 0.16667
 
 **-g _float_**: is the the gutter width between charts in texels, which defaults to 2.0
+
+**-lms**, **-lfs**: Limits on merge stretching and/or face stretching. These are artist controls that are generally useful when long triangles grouped with uniformly sized triangles.
 
 **-w**, **-h**: number texture width/height for the atlas, defaults to 512x512.
 
