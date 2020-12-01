@@ -11,7 +11,7 @@ HRESULT UVAtlasCreate(
     const float *pIMTArray,
     std::function<HRESULT(float percentComplete)> statusCallBack,
     float callbackFrequency,
-    DWORD options,
+    UVATLAS options,
     std::vector<UVAtlasVertex>& vMeshOutVertexBuffer,
     std::vector<uint8_t>& vMeshOutIndexBuffer,
     std::vector<uint32_t>* pvFacePartitioning = nullptr,
@@ -45,6 +45,8 @@ _options_: A combination of UVATLAS flags
 * ``UVATLAS_DEFAULT`` - By default, meshes with 25,000 or more faces default to "fast", otherwise they use "quality".
 * ``UVATLAS_GEODESIC_FAST`` - Uses approximations to improve charting speed at the cost of added stretch or more charts.
 * ``UVATLAS_GEODESIC_QUALITY`` - Provides better quality charts, but requires more time and memory than fast.
+* ``UVATLAS_LIMIT_MERGE_STRETCH`` - Enforces a threshold limit on merges that stretch the triangles too much.
+* ``UVATLAS_LIMIT_FACE_STRETCH`` - Enforces a upper-limit limit on face stretches.
 _vMeshOutVertexBuffer_, _vMeshOutIndexBuffer_: Resulting mesh data after UV atlasing which will have a different vertex order and new vertices due to duplication. The position data is replicated from the original vertices, but has unique uv data. The number of output faces is the same as the input positions array.
 
 _pvFacePartitioning_: A pointer to an array of the final face-partitioning data. Can be nullptr.
