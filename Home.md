@@ -33,4 +33,4 @@ See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalent
 
 # Credits
 
-The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions from Chris Messer, Steve Schroeder, Microsoft Research China, and Team Bungie
+The UVAtlas library is the work of Xin Huang and Chuck Walbourn, with contributions from Chris Messer, Steve Schroeder, Microsoft Research China, and Team Bungie.
