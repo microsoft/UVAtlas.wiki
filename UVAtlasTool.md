@@ -36,7 +36,7 @@ The optional command-line switches are described in the following table.
 
 **-g _float_**: is the the gutter width between charts in texels, which defaults to 2.0
 
-**-lms**, **-lfs**: Limits on merge stretching and/or face stretching. These are artist control toggles that are generally useful when long triangles grouped with uniformly sized triangles.
+**-lms**, **-lfs**: Limits on merge stretching and/or face stretching. These are artist control toggles that are generally useful when long triangles are grouped with uniformly sized triangles.
 
 **-w**, **-h**: number texture width/height for the atlas, defaults to 512x512.
 
