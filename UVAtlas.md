@@ -108,6 +108,18 @@ Alternatively you can use [NuGet](https://docs.microsoft.com/en-us/nuget/what-is
 
 You should use the NuGet interface to check for updates if you have an older version installed.
 
+## CMake
+
+You can reference the *UVAtlas* CMake package using:
+
+```
+find_package(uvatlas CONFIG REQUIRED)
+
+target_link_libraries(foo Microsoft::UVAtlas)
+```
+
+> If using vcpkg, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg.cmake`` -or- you need to provide a path to the installed package per-configuration in the ``uvatlas_DIR`` variable. Otherwise the ``find_package`` will fail.
+
 # Reference
 Zhou et al, "Iso-charts: Stretch-driven Mesh Parameterization using Spectral Analysis", Eurographics Symposium on Geometry Processing (2004) [link](http://research.microsoft.com/en-us/um/people/johnsny/papers/isochart.pdf)
 
