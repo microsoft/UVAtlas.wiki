@@ -118,7 +118,9 @@ find_package(uvatlas CONFIG REQUIRED)
 target_link_libraries(foo Microsoft::UVAtlas)
 ```
 
-> If using vcpkg, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg.cmake`` -or- you need to provide a path to the installed package per-configuration in the ``uvatlas_DIR`` variable. Otherwise the ``find_package`` will fail.
+If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg\scripts\buildsystems\vcpkg.cmake``. If not using *vcpkg*, you need to provide a per-configuration path to the installed location in the ``uvatlas_DIR`` variable. Otherwise the ``find_package`` will fail.
+
+![vcpkg toolchain setting](https://github.com/Microsoft/UVAtlas/wiki/images/cmakevcpkg.png)
 
 # Reference
 Zhou et al, "Iso-charts: Stretch-driven Mesh Parameterization using Spectral Analysis", Eurographics Symposium on Geometry Processing (2004) [link](http://research.microsoft.com/en-us/um/people/johnsny/papers/isochart.pdf)
