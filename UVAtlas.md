@@ -112,19 +112,19 @@ You should use the NuGet interface to check for updates if you have an older ver
 The UVAtlas library is also available through the [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager.
 
 ```
-.\vcpkg\vcpkg install uvatlas
+vcpkg install uvatlas
 ```
 
 For the 64-bit version of the library, use:
 
 ```
-.\vcpkg\vcpkg install uvatlas:x64-windows
+vcpkg install uvatlas:x64-windows
 ```
 
 For the Universal Windows Platform (UWP) versions, use:
 
 ```
-.\vcpkg\vcpkg install uvatlas:x64-uwp
+vcpkg install uvatlas:x64-uwp
 ```
 
 > ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, ``windows-static`` and ``uwp`` triplets are supported.
