@@ -127,7 +127,19 @@ For the Universal Windows Platform (UWP) versions, use:
 .\vcpkg\vcpkg install uvatlas:x64-uwp
 ```
 
-> ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, and ``uwp`` triplets are supported.
+> ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, ``windows-static`` and ``uwp`` triplets are supported.
+
+For [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), use:
+
+```
+./vcpkg install uvatlas:x64-linux
+```
+
+```
+./vcpkg install uvatlas:arm64-linux
+```
+
+> Non-Win32 support requires a C++17 conformant compiler & library. GNUC 9 or later is supported.
 
 ## CMake
 
