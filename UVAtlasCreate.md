@@ -108,6 +108,8 @@ for( size_t j = 0; j < nTotalVerts; ++j )
 auto newIB = reinterpret_cast<const uint16_t*>( &ib.front() );
 ```
 
+> This example makes use of [DirectXMesh](https://github.com/microsoft/DirectXMesh)
+
 # Remarks
 
 UVAtlas can partition mesh geometry two ways:
