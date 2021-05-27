@@ -5,7 +5,8 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 [![Nuget Win32](https://img.shields.io/nuget/dt/uvatlas_desktop_2017?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/uvatlas_desktop_2017/) 
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/UVAtlas?style=for-the-badge)
-![Azure DevOps build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1223?style=for-the-badge)
+![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1223?label=BUILD%20%28WIN32%29&style=for-the-badge)
+![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1667?label=BUILD%20%28WSL%29&style=for-the-badge)
 ![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1224?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
 
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas.
