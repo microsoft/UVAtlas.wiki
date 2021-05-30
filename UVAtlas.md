@@ -155,6 +155,10 @@ If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` 
 
 ![vcpkg toolchain setting](https://github.com/Microsoft/UVAtlas/wiki/images/cmakevcpkg.png)
 
+# Mesh conditioning
+
+The UVAtlas library will have problems partitioning a non-manifold mesh. It's recommended that you use the **DirectXMesh** [Clean](https://github.com/microsoft/DirectXMesh/wiki/DirectXMesh#mesh-cleanup-and-validation) on your mesh data before computing with UVAtlas.
+
 # Reference
 Zhou et al, "Iso-charts: Stretch-driven Mesh Parameterization using Spectral Analysis", Eurographics Symposium on Geometry Processing (2004) [link](http://research.microsoft.com/en-us/um/people/johnsny/papers/isochart.pdf)
 
