@@ -16,7 +16,7 @@ uvatlas [-r]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
     [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-l] [-y]
-    [-ib32] [-fn <format>] [-fuv <format>] [-fc <format>]
+    [-ib32] [-fn <format>] [-fuv <format>] [-fc <format>] [-uv2]
     [-nologo] [-flist <filename>]
     <file-name(s)>
 ```
@@ -86,6 +86,8 @@ The optional command-line switches are described in the following table.
 **-fuv _format_**: Sets the format for writing vertex texture coordinates for ``SDKMESH`` output: ``float2`` (the default) or ``float16_2``. This switch is not supported by ``CMO`` or ``VBO``.
 
 **-fc _format_**: Sets the format for writing vertex color for ``SDKMESH`` output: ``bgra`` (the default), ``rgba``, ``float4``, ``float16_4``, ``rgba_10`` or ``r11g11b10``. This switch is not supported by ``CMO`` or ``VBO``.
+
+**-uv2**: If the model already has a texture coordinate channel, then the isochart uvs are placed into a second channel. This is only supported for ``SDKMESH``.
 
 **-nologo**: suppress copyright message.
 
