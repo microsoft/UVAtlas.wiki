@@ -55,7 +55,7 @@ The following standard parameters are used throughout the library:
 
 * **statusCallback**: Since the atlas creation process can be very CPU intensive, this allows the programmer to specify a function to be called periodically to provide feedback status to the user. It should return ``S_OK`` to continue and ``E_ABORT`` to abort the current operation.
 
-* **callbackFrequency**: This lets you specify how often the callback will be invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY``.
+* **callbackFrequency**: This provides a scalar value between 0..1 to control approximately how often the callback is invoked. You can use the default value of ``UVATLAS_DEFAULT_CALLBACK_FREQUENCY`` which is `` 0.0001f``.
 
 # Adding to a VS solution
 In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate ``.vcxproj`` file to your solution.
