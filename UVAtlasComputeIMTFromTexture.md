@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Calculates per-triangle IMT's from a texture mapped onto a mesh, to be used as input to [[UVAtlasCreate]] or [[UVAtlasPartition]].
 
 ```cpp

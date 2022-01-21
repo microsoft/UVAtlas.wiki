@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Create a UV atlas for a mesh, which is then followed by a call to [[UVAtlasPack]].
 
 ```cpp

@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Calculate per-triangle IMT's from per-texel data. This function is similar to [[UVAtlasComputeIMTFromTexture]], but can calculate higher dimensional values than 4.
 
 ```cpp

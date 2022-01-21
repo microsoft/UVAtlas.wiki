@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 This function applies a vertex remap from [[UVAtlasCreate]] or [[UVAtlasPartition]] to a vertex buffer if data beyond the content of ``UVAtlasVertex`` is used.
 
 The data from the uv texture coordinates in _vMeshOutVertexBuffer_ must be merged into the final VB after applying the remap.

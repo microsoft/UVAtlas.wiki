@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Calculate per-triangle IMT's from per-vertex data, to be used as input to [[UVAtlasCreate]] or [[UVAtlasPartition]]. This function allows you to calculate the IMT based off of any value in a mesh (color, normal, etc.).
 
 ```cpp

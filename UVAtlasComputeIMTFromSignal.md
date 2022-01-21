@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Calculates per-triangle IMT's from a custom application-specified signal that varies over the surface of the mesh (generally at a higher frequency than vertex data), to be used as input to [[UVAtlasCreate]] or [[UVAtlasPartition]]. The signal is evaluated via a user-specified callback function.
 
 ```cpp

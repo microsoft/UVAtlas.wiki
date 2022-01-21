@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Create a UV atlas for a mesh. This function performs the same operation as [[UVAtlasPartition]] then [[UVAtlasPack]].
 
 ```cpp

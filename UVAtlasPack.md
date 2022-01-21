@@ -1,3 +1,6 @@
+|[[UVAtlas]]|
+|---|
+
 Pack mesh partitioning data into an atlas from the partition created by [[UVAtlasPartition]]
 
 ```cpp
