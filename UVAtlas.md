@@ -82,6 +82,8 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
+> For VS 2019, use of the 16.4 update or later is required.
+
 <table>
  <tr>
   <td>UVAtlas_2017_Win10</td>
@@ -97,11 +99,11 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) is recommended.
+> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) is required.
 
 In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a Universal Windows Platform (UWP) app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
- In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
+In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
 
 See also the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-project-to-project-references/)
 
@@ -162,9 +164,18 @@ find_package(uvatlas CONFIG REQUIRED)
 target_link_libraries(foo Microsoft::UVAtlas)
 ```
 
-If using *vcpkg C++ Package Manager*, then you add the ``CMAKE_TOOLCHAIN_FILE`` path to ``vcpkg\scripts\buildsystems\vcpkg.cmake``. If not using *vcpkg*, you need to provide a per-configuration path to the installed location in the ``uvatlas_DIR`` variable. Otherwise the ``find_package`` will fail.
+If using ``CMakePresets.json`` set the environment variable ``VCPKG_ROOT`` and add:
 
-![vcpkg toolchain setting](https://github.com/Microsoft/UVAtlas/wiki/images/cmakevcpkg.png)
+```
+"cacheVariables": {
+  CMAKE_TOOLCHAIN_FILE": {
+    value": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+    "type": "FILEPATH"
+  }
+},
+```
+
+If not using **vcpkg**, you have to provide a per-configuration path to the individual installed package in the ``uvatlas_DIR`` variable. Otherwise the ``find_package`` will fail.
 
 # Mesh conditioning
 
