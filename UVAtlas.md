@@ -82,20 +82,12 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2019, use of the 16.4 update or later is required.
+> For VS 2019, use of the 16.7 update or later is required.
 
 <table>
  <tr>
-  <td>UVAtlas_2017_Win10</td>
-  <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (19041).</td>
- </tr>
- <tr>
-  <td>UVAtlas_Windows10_2017</td>
-  <td>Universal Windows Platform (UWP) apps building with VS 2017 with the Windows 10 SDK (19041).</td>
- </tr>
- <tr>
   <td>UVAtlas_XboxOneXDK_2017</td>
-  <td>Xbox One exclusive apps building with VS 2017 using the Xbox One XDK (<I>June 2017 QFE 4 or later recommended</I>).</td>
+  <td>Xbox One exclusive apps building with VS 2017 using the Xbox One XDK (<I>April 2018 XDK or later</I>).</td>
  </tr>
 </table>
 
