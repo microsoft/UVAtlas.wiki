@@ -17,7 +17,7 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
 
-See this [blog post](https://walbourn.github.io/uvatlas-return-of-the-isochart/) and [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas) for an overview.
+See this [blog post](https://walbourn.github.io/uvatlas-return-of-the-isochart/) and [Microsoft Docs](https://docs.microsoft.com/windows/win32/direct3d9/using-uvatlas) for an overview.
 
 [[UVAtlas]] library
 

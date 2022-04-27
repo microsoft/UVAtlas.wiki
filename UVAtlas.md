@@ -1,4 +1,4 @@
-UVAtlas implements the same isochart atlas algorithm as was present in the deprecated D3DX9 utility library. For an overview of this technology, see the Direct3D 9 documentation on [Microsoft Docs](https://docs.microsoft.com/en-us/windows/desktop/direct3d9/using-uvatlas).
+UVAtlas implements the same isochart atlas algorithm as was present in the deprecated D3DX9 utility library. For an overview of this technology, see the Direct3D 9 documentation on [Microsoft Docs](https://docs.microsoft.com/windows/win32/direct3d9/using-uvatlas).
 
 # Headers
 The majority of the header files here are intended for internal implementation of the library only. Only the **Inc** folder is meant as a 'public' header for the library.
@@ -102,7 +102,7 @@ See also the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexi
 > You'll likely want to add both [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) to your solution as well, although it's not strictly required.
 
 ## Using NuGet package manager
-Alternatively you can use [NuGet](https://docs.microsoft.com/en-us/nuget/what-is-nuget) to install the UVatlas package. Use *Project / Manage NuGet Packages...* then select "Online" and search for "UVAtlas".
+Alternatively you can use [NuGet](https://docs.microsoft.com/nuget/what-is-nuget) to install the UVatlas package. Use *Project / Manage NuGet Packages...* then select "Online" and search for "UVAtlas".
 
 <table>
  <tr>
@@ -138,7 +138,7 @@ The **vcpkg** port supports one optional feature.
 
 * ``eigen``: Uses Eigen and Spectra for the eigen-value computations.
 
-For [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), use:
+For [Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/install-win10), use:
 
 ```
 ./vcpkg install uvatlas:x64-linux
