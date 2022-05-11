@@ -35,6 +35,10 @@ UVAtlas is also available on NuGet
 
 * [Windows desktop app using VS 2019 or VS 2022](https://www.nuget.org/packages/uvatlas_desktop_2019)
 
+# vcpkg C++ Package Manager
+
+UVAtlas has a vcpkg [port](https://github.com/microsoft/vcpkg/tree/master/ports/uvatlas) as well.
+
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
