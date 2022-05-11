@@ -34,7 +34,7 @@ UVAtlas is also available on NuGet
 
 # vcpkg C++ Package Manager
 
-UVAtlas has a vcpkg [port](https://github.com/microsoft/vcpkg/tree/master/ports/uvatlas) as well.
+UVAtlas has a vcpkg installation [port](https://github.com/microsoft/vcpkg/tree/master/ports/uvatlas) as well.
 
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
