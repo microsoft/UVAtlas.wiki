@@ -27,9 +27,6 @@ See this [blog post](https://walbourn.github.io/uvatlas-return-of-the-isochart/)
 
 [[Resources]]
 
-# CodePlex
-UVAtlas was formerly hosted on [CodePlex](https://uvatlas.codeplex.com/).
-
 # NuGet
 UVAtlas is also available on NuGet
 
