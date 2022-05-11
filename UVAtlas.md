@@ -82,7 +82,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2019, use of the 16.7 update or later is required.
+> For VS 2019, use of the 16.9 update or later is required.
 
 <table>
  <tr>
@@ -101,13 +101,18 @@ See also the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexi
 
 > You'll likely want to add both [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) to your solution as well, although it's not strictly required.
 
+### Archived
+These packages are no longer supported:
+
+* [Windows desktop app using VS 2017](https://www.nuget.org/packages/uvatlas_desktop_2017/)
+
 ## Using NuGet package manager
 Alternatively you can use [NuGet](https://docs.microsoft.com/nuget/what-is-nuget) to install the UVatlas package. Use *Project / Manage NuGet Packages...* then select "Online" and search for "UVAtlas".
 
 <table>
  <tr>
-  <td><a href="https://www.nuget.org/packages/uvatlas_desktop_2017/">uvatlas_desktop_2017</a></td>
-  <td>This NuGet is configured for Windows desktop C++ applications building with VS 2017, VS 2019, or VS 2022 Community/Professional or higher for Windows 7 Service Pack 1 or later.</td>
+  <td><a href="https://www.nuget.org/packages/uvatlas_desktop_2019/">uvatlas_desktop_2019</a></td>
+  <td>This NuGet is configured for Windows desktop C++ applications building with VS 2019 or VS 2022 Community/Professional or higher for Windows 7 Service Pack 1 or later.</td>
  </tr>
 </table>
 
