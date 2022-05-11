@@ -28,8 +28,7 @@ See this [blog post](https://walbourn.github.io/uvatlas-return-of-the-isochart/)
 [[Resources]]
 
 # NuGet
-UVAtlas is also available on NuGet
-
+UVAtlas is also available from the NuGet Gallery:
 * [Windows desktop app using VS 2019 or VS 2022](https://www.nuget.org/packages/uvatlas_desktop_2019)
 
 # vcpkg C++ Package Manager
