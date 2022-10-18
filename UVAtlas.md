@@ -82,7 +82,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2019, use of the 16.9 update or later is required.
+> For VS 2019, use of the 16.11 is required as all previous versions are no longer supported.
 
 <table>
  <tr>
