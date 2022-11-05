@@ -12,7 +12,7 @@ uvatlas [-r]
     [-q <level>] [-n <number>] [-st <float>] [-g <float>]
     [-lms] [-lfs]
     [-w <number>] [-h <number>]
-    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw]  [-c] [-t] [-it <filename>]
+    [-ta | -ga] [-nn | -na | -ne] [-tt | -tb] [-cw]  [-c] [-t [-vn]] [-it <filename>]
     [-iv <channel>] [-sdkmesh | -cmo | -vbo | -wf] [-nodds]
     [-flip] [-flipu] [-flipv] [-flipz]
     [-o <filename] [-l] [-y]
@@ -54,7 +54,7 @@ The optional command-line switches are described in the following table.
 
 **-c**: generate mesh with colors showing charts (replaces the materials set and attributes in the output).
 
-**-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended.
+**-t**: generates a separate mesh with uvs as position information to allow visualization of the isochart. Output name has ``_texture`` appended. If you also specify **-vn** the output mesh will have per-vertex colors for visualization of the normals as well.
 
 **-it _filename_**: calculates IMT for the mesh using this texture file using ``dds``, ``tga``, ``hdr``, or a WIC-supported format (``bmp``, ``jpg``, ``png``, ``jxr``, etc.).
 
