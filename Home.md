@@ -12,7 +12,8 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1663?label=BUILD%20%28CMake%29&style=for-the-badge)
 ![Azure DevOps CMake Latest](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2056?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
 
-![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1667?label=BUILD%20%28WSL%29&style=for-the-badge)
+![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1667?label=BUILD%20%28WSL%20GCC%209%29&style=for-the-badge)
+![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2137?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
 ![Azure DevOps MinGW](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2013?label=BUILD%20%28MinGW%29&style=for-the-badge)
 
 ![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1224?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
