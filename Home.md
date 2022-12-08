@@ -7,17 +7,17 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/UVAtlas?style=for-the-badge) ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/UVAtlas?style=for-the-badge)
 
 ![Azure DevOps VS 2019](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2219?label=BUILD%20%28VS%202019%29&style=for-the-badge)
-![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1852?label=BUILD%20%28VS%202022%29&style=for-the-badge)
+![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2220?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
-![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1663?label=BUILD%20%28CMake%29&style=for-the-badge)
-![Azure DevOps CMake Latest](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2056?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
+![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2221?label=BUILD%20%28CMake%29&style=for-the-badge)
+![Azure DevOps CMake Latest](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2222?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
 
-![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1667?label=BUILD%20%28WSL%20GCC%209%29&style=for-the-badge)
-![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2137?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
-![Azure DevOps MinGW](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2013?label=BUILD%20%28MinGW%29&style=for-the-badge)
+![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2223?label=BUILD%20%28WSL%20GCC%209%29&style=for-the-badge)
+![Azure DevOps WSL](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2224?label=BUILD%20%28WSL%20GCC%2011%29&style=for-the-badge)
+![Azure DevOps MinGW](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2225?label=BUILD%20%28MinGW%29&style=for-the-badge)
 
-![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1224?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
-![Azure DevOps test suite build VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2126?label=BUILD%20%28TEST%20SUITE%20VS%202022%29&style=for-the-badge)
+![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2226?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
+![Azure DevOps test suite build VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2227?label=BUILD%20%28TEST%20SUITE%20VS%202022%29&style=for-the-badge)
 
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas.
 
