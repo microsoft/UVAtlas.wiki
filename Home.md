@@ -6,7 +6,7 @@ http://go.microsoft.com/fwlink/?LinkID=512686
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/UVAtlas?style=for-the-badge) ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/UVAtlas?style=for-the-badge)
 
-![Azure DevOps VS 2019](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1223?label=BUILD%20%28VS%202019%29&style=for-the-badge)
+![Azure DevOps VS 2019](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2219?label=BUILD%20%28VS%202019%29&style=for-the-badge)
 ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1852?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
 ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/1663?label=BUILD%20%28CMake%29&style=for-the-badge)
