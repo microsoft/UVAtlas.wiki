@@ -84,15 +84,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 > For VS 2019, use of the [16.11](https://walbourn.github.io/vs-2019-update-11/) is required as all previous versions are no longer supported.
 
-<table>
- <tr>
-  <td>UVAtlas_XboxOneXDK_2017</td>
-  <td>Xbox One exclusive apps building with VS 2017 using the Xbox One XDK (<I>April 2018 XDK or later</I>).</td>
- </tr>
-</table>
-
-> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) is required.
-
 In your application's project, right-click on the **Project** and use "References...", then "Add New Reference...", and then check the UVAtlas project name and click OK. For a Universal Windows Platform (UWP) app or Xbox One solution, you need to set _Reference Assembly Output_ to false since UVAtlas is a static C++ library and not a WinRT component.
 
 In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `UVAtlas\Inc;`--assuming you have the UVAtlas folder in the same directory as your ``sln`` file, it should be `$(SolutionDir$)\UVAtlas\Inc;`--to the _Additional Include Directories_ properties. Click Apply.
