@@ -76,10 +76,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
   <td>UVAtlas_2019_Win10</td>
   <td>Windows desktop applications for Windows 7 Service Pack 1 or later building with VS 2019 Community, Professional or higher with the latest installed Windows 10 SDK.</td>
  </tr>
- <tr>
-  <td>UVAtlas_Windows10_2019</td>
-  <td>Universal Windows Platform (UWP) apps building with VS 2019 with the latest install Windows 10 SDK.</td>
- </tr>
 </table>
 
 > For VS 2019, use of the [16.11](https://walbourn.github.io/vs-2019-update-11/) is required as all previous versions are no longer supported.
