@@ -19,7 +19,7 @@
 
 # Related Projects
 
-[A python wrapper of UVAtlasTool](https://github.com/microsoft/UVAtlas)](https://github.com/f1shel/pyatlas)
+[A python wrapper of UVAtlasTool](https://github.com/f1shel/pyatlas)
 
 [DirectXMesh](https://github.com/Microsoft/DirectXMesh)
 
