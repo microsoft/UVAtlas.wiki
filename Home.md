@@ -43,6 +43,10 @@ UVAtlas has a vcpkg installation [port](https://github.com/microsoft/vcpkg/tree/
 
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
+# Support
+
+For bug reports and feature requests, please use GitHub [issues](https://github.com/microsoft/UVAtlas/issues) for this project.
+
 # Security
 
 The UVAtlas library functions are invoked by client code. While effort is made to validate parameters and arguments in code, the client code is responsible for validating any relevant user-input.
