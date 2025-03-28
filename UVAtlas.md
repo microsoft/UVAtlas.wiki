@@ -63,18 +63,18 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 <table>
  <tr>
   <td>UVAtlas_2022_Win10</td>
-  <td>Windows desktop applications for Windows 8.1 or later building with VS 2022 Community, Professional or higher with the latest installed Windows 10 SDK.</td>
+  <td>Windows desktop applications for Windows 8.1 or later building with VS 2022 Community, Professional or higher with the latest installed Windows SDK.</td>
  </tr>
  <tr>
   <td>UVAtlas_Windows10_2022</td>
-  <td>Universal Windows Platform (UWP) apps building with VS 2022 with the latest install Windows 10 SDK.</td>
+  <td>Universal Windows Platform (UWP) apps building with VS 2022 with the latest install Windows SDK.</td>
  </tr>
 </table>
 
 <table>
  <tr>
   <td>UVAtlas_2019_Win10</td>
-  <td>Windows desktop applications for Windows 8.1 or later building with VS 2019 Community, Professional or higher with the latest installed Windows 10 SDK.</td>
+  <td>Windows desktop applications for Windows 8.1 or later building with VS 2019 Community, Professional or higher with the latest installed Windows SDK.</td>
  </tr>
 </table>
 
@@ -95,6 +95,10 @@ Alternatively you can use [NuGet](https://docs.microsoft.com/nuget/what-is-nuget
  <tr>
   <td><a href="https://www.nuget.org/packages/uvatlas_desktop_2019/">uvatlas_desktop_2019</a></td>
   <td>This NuGet is configured for Windows desktop C++ applications building with VS 2019 or VS 2022 Community/Professional or higher for Windows 8.1 or later.</td>
+ </tr>
+ <tr>
+  <td><a href="https://www.nuget.org/packages/uvatlas_desktop_win10/">uvatlas_desktop_win10</a></td>
+  <td>This NuGet is configured for Windows desktop C++ applications building with VS 2022 Community/Professional or higher for Windows 8.1 or later. <i>This packages includes ARM64 binaries.</i></td>
  </tr>
 </table>
 
