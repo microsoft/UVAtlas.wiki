@@ -19,7 +19,7 @@ https://go.microsoft.com/fwlink/?LinkID=512686
 ![Azure DevOps test suite build](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2226?label=BUILD%20%28TEST%20SUITE%29&style=for-the-badge)
 ![Azure DevOps test suite build VS 2022](https://img.shields.io/azure-devops/build/mscodehub/c083e54b-cdc7-4b8b-8bf6-0d874500b610/2227?label=BUILD%20%28TEST%20SUITE%20VS%202022%29&style=for-the-badge)
 
-![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas.
+![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **UVAtlas**, a shared source library for creating and packing an isochart texture atlas. For some recent changes, see [this blog post](https://walbourn.github.io/github-project-updates-2025/).
 
 ![Isochart](https://github.com/Microsoft/UVAtlas/wiki/isochart.jpg)
 
