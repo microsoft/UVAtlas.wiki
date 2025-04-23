@@ -148,6 +148,8 @@ For [Windows Subsystem for Linux](https://docs.microsoft.com/windows/wsl/install
 
 > Non-Win32 support requires a C++17 conformant compiler & library. GNUC 9 will work; GNUC 11.3 or later is recommended.
 
+> If using vcpkg+MSBuild integration and the DLL versions of the libraries (i.e. not the *-static* triplets), you will need to manually define the preprocessor symbol `UVATLAS_IMPORT` or you will get link errors. This is automatically set for CMake integration when using CMake targets.
+
 ## CMake
 
 You can reference the *UVAtlas* CMake package using:
