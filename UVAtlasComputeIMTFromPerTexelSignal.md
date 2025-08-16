@@ -27,3 +27,13 @@ _options_: A combination of ``UVATLAS_IMT`` flags
 * ``UVATLAS_IMT_WRAP_UV`` - Wrap in both the U and V dimensions.
 
 _pIMTArray_: The resulting IMT data which is passed to [[UVAtlasCreate]] or [[UVAtlasPack]] which is an array of 3 float values per face.
+
+# Returns
+
+These functions will succeed with an `S_OK` or will return an HRESULT error code (``E_INVALIDARG``, ``E_OUTOFMEMORY``, ``E_FAIL``, ``E_POINTER``, ``E_UNEXPECTED``, or ``HRESULT_FROM_WIN32(ERROR_ARITHMETIC_OVERFLOW)``).
+
+If *statusCallBack* returns false, this function will return `E_ABORT`.
+
+# Exceptions
+
+These functions do not throw C++ exceptions, but are not marked `noexcept` because *statusCallBack* could generate one.

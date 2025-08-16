@@ -25,6 +25,16 @@ _signalCallback_: Callback to use to get the signal. It is given the uv coordina
 
 _pIMTArray_: The resulting IMT data which is passed to [[UVAtlasCreate]] or [[UVAtlasPack]] which is an array of 3 float values per face.
 
+# Returns
+
+These functions will succeed with an `S_OK` or will return an HRESULT error code (``E_INVALIDARG``, ``E_OUTOFMEMORY``, ``E_FAIL``, ``E_POINTER``, ``E_UNEXPECTED``, or ``HRESULT_FROM_WIN32(ERROR_ARITHMETIC_OVERFLOW)``).
+
+If *statusCallBack* returns false, this function will return `E_ABORT`.
+
+# Exceptions
+
+These functions do not throw C++ exceptions, but are not marked `noexcept` because *statusCallBack* could generate one.
+
 # Remarks
 
 This function requires that the input mesh contain a signal-to-mesh texture mapping (i.e.. texture coordinates). It allows the user to define a signal arbitrarily over the surface of the mesh.

@@ -24,6 +24,16 @@ _options_: A combination of ``UVATLAS_IMT`` flags
 * ``UVATLAS_IMT_WRAP_UV`` - Wrap in both the U and V dimensions.
 _pIMTArray_: The resulting IMT data which is passed to [[UVAtlasCreate]] or [[UVAtlasPack]] which is an array of 3 float values per face.
 
+# Returns
+
+These functions will succeed with an `S_OK` or will return an HRESULT error code (``E_INVALIDARG``, ``E_OUTOFMEMORY``, ``E_FAIL``, ``E_POINTER``, ``E_UNEXPECTED``, ``HRESULT_FROM_WIN32(ERROR_ARITHMETIC_OVERFLOW)``, or ``HRESULT_FROM_WIN32(ERROR_NOT_SUPPORTED)``).
+
+If *statusCallBack* returns false, this function will return `E_ABORT`.
+
+# Exceptions
+
+These functions do not throw C++ exceptions, but are not marked `noexcept` because *statusCallBack* could generate one.
+
 # Remarks
 
 Given a texture that maps over the surface of the mesh, the algorithm computes the IMT for each face. This will cause triangles containing lower-frequency signal data to take up less space in the final texture atlas when parameterized with the UVAtlas functions. The texture is assumed to be interpolated over the mesh bi-linearly.

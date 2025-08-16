@@ -62,6 +62,16 @@ _maxStretchOut_: Returns maximum stretch. Can be nullptr.
 
 _numChartsOut_: Returns number of charts created. Can be nullptr.
 
+# Returns
+
+These functions will succeed with an `S_OK` or will return an HRESULT error code (``E_INVALIDARG``, ``E_OUTOFMEMORY``, ``E_FAIL``, ``E_POINTER``, ``E_UNEXPECTED``, ``HRESULT_FROM_WIN32(ERROR_ARITHMETIC_OVERFLOW)``, or ``HRESULT_FROM_WIN32(ERROR_NOT_SUPPORTED)``).
+
+If *statusCallBack* returns false, this function will return `E_ABORT`.
+
+# Exceptions
+
+These functions do not throw C++ exceptions, but are not marked `noexcept` because *statusCallBack* could generate one.
+
 # Example
 
 ```cpp

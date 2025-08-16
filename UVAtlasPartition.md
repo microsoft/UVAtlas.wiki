@@ -27,6 +27,16 @@ See [[UVAtlasCreate]] which details the majority of the parameters to this funct
 
 _vPartitionResultAdjacency_: Contains three values per face. This is used as input to the [[UVAtlasPack]].
 
+# Returns
+
+These functions will succeed with an `S_OK` or will return an HRESULT error code (``E_INVALIDARG``, ``E_OUTOFMEMORY``, ``E_FAIL``, ``E_POINTER``, ``E_UNEXPECTED``, ``HRESULT_FROM_WIN32(ERROR_ARITHMETIC_OVERFLOW)``, or ``HRESULT_FROM_WIN32(ERROR_NOT_SUPPORTED)``).
+
+If *statusCallBack* returns false, this function will return `E_ABORT`.
+
+# Exceptions
+
+These functions do not throw C++ exceptions, but are not marked `noexcept` because *statusCallBack* could generate one.
+
 # Remarks
 
 UVAtlas can partition mesh geometry two ways:
