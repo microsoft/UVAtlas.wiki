@@ -2,7 +2,7 @@ https://go.microsoft.com/fwlink/?LinkID=512686
 
 [![GitHub All Releases](https://img.shields.io/github/downloads/Microsoft/UVAtlas/total?style=for-the-badge) ![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/UVAtlas?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest)
 
-[![Nuget Win32](https://img.shields.io/nuget/dt/uvatlas_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/uvatlas_desktop_2019/) [![Nuget VS 2017](https://img.shields.io/nuget/dt/uvatlas_desktop_2017?label=NuGet%20%28VS%202017%29&style=for-the-badge)](https://www.nuget.org/packages/uvatlas_desktop_2017/) 
+[![Nuget Win32](https://img.shields.io/nuget/dt/uvatlas_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/uvatlas_desktop_2019/)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/UVAtlas?style=for-the-badge) ![Code size](https://img.shields.io/github/languages/code-size/Microsoft/UVAtlas?style=for-the-badge)
 
