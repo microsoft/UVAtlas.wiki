@@ -1,6 +1,6 @@
 https://go.microsoft.com/fwlink/?LinkID=512686
 
-**This library is in maintenance mode and is provided as-is. New feature development has ceased, but critical bug fixes and updates to support new toolchains and dependencies may still be made.**
+:warning: *This library is in maintenance mode and is provided as-is. New feature development has ceased, but critical bug fixes and updates to support new toolchains and dependencies may still be made.*
 
 [![GitHub All Releases](https://img.shields.io/github/downloads/Microsoft/UVAtlas/total?style=for-the-badge) ![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/UVAtlas?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest)
 
