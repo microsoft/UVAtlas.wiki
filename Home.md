@@ -2,7 +2,7 @@ https://go.microsoft.com/fwlink/?LinkID=512686
 
 :warning: *This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
 
-[![GitHub All Releases](https://img.shields.io/github/downloads/Microsoft/UVAtlas/total?style=for-the-badge) ![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/UVAtlas?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest)
+![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/UVAtlas?style=for-the-badge)](https://github.com/microsoft/UVAtlas/releases/latest)
 
 [![Nuget Win32](https://img.shields.io/nuget/dt/uvatlas_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/uvatlas_desktop_2019/)
 
