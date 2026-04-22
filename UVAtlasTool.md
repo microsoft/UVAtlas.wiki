@@ -4,6 +4,14 @@ This UVAtlas sample is an implementation of the **uvatlas** command-line sample 
 
 _The original tool imported from legacy X files. This version imports from WaveFront Object (OBJ) or VBO files._
 
+# Installation
+
+```
+winget install Microsoft.DirectX.UVAtlas
+```
+
+> UVAtlas can be built from source in this project as well.
+
 # Syntax
 ``UVAtlasTool.exe`` uses the following command syntax:
 
